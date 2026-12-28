@@ -1,5 +1,8 @@
 <h1 align="center">Full Stack Developer</h1>
-<h3 align="center">Java (Spring Boot) • Angular • Microservices &amp; Scalable Systems</h3>
+
+<h3 align="center">
+  Java (Spring Boot) • Angular • Microservices &amp; Scalable Systems
+</h3>
 
 <p align="center">
   Building robust, scalable enterprise applications, from MVPs to large-scale microservices architectures.
@@ -10,7 +13,7 @@
   &nbsp;|&nbsp;
   <a href="https://t.me/Tatyoko28"><b>Telegram</b></a>
   &nbsp;|&nbsp;
-  <a href="https://wa.me/+79085118023"><b>WhatsApp</b></a>
+  <a href="https://wa.me/79085118023"><b>WhatsApp</b></a>
 </p>
 
 <hr>
@@ -53,60 +56,15 @@
 
 <h2>Technical Skills</h2>
 
-<table>
-  <thead>
-    <tr>
-      <th align="left">Domain</th>
-      <th align="left">Technologies</th>
-    </tr>
-  </thead>
-  <tbody>
-    <tr>
-      <td><b>Backend</b></td>
-      <td>Java / Java Core, Spring Boot, Spring Framework, Spring Data JPA, Hibernate / JPA, Spring Security</td>
-    </tr>
-    <tr>
-      <td><b>Architecture</b></td>
-      <td>Microservices, REST API, gRPC, API Gateway</td>
-    </tr>
-    <tr>
-      <td><b>Database</b></td>
-      <td>SQL, PostgreSQL, Redis</td>
-    </tr>
-    <tr>
-      <td><b>Security</b></td>
-      <td>Keycloak, OAuth2, JWT</td>
-    </tr>
-    <tr>
-      <td><b>Messaging</b></td>
-      <td>Apache Kafka, RabbitMQ</td>
-    </tr>
-    <tr>
-      <td><b>Testing</b></td>
-      <td>JUnit / Mockito, Integration Testing, WireMock</td>
-    </tr>
-    <tr>
-      <td><b>Frontend</b></td>
-      <td>Angular, React, TypeScript</td>
-    </tr>
-    <tr>
-      <td><b>DevOps</b></td>
-      <td>Docker, Kubernetes, CI/CD, GitHub Actions, Git, Maven / Gradle, Linux</td>
-    </tr>
-    <tr>
-      <td><b>Cloud</b></td>
-      <td>AWS, EKS, ECS, CloudFormation</td>
-    </tr>
-    <tr>
-      <td><b>Monitoring</b></td>
-      <td>Grafana, Prometheus, Distributed Tracing</td>
-    </tr>
-    <tr>
-      <td><b>Practices</b></td>
-      <td>Code Review</td>
-    </tr>
-  </tbody>
-</table>
+<p align="center">
+  <a href="https://drive.google.com/file/d/19saA6O43Fb3wgYHN1JBiA0_183aPY8vU/view?usp=sharing">
+    <img
+      src="https://drive.google.com/thumbnail?id=19saA6O43Fb3wgYHN1JBiA0_183aPY8vU&amp;sz=w1600"
+      alt="Technologies - Java, Spring Boot, Angular, Microservices Architecture, Kubernetes, TensorFlow, Docker, PostgreSQL, Apache Kafka, WebSocket, Redis, Firebase, AWS, Grafana, API Testing, Swagger, Next.js, Cloudflare and CI/CD"
+      width="100%"
+    />
+  </a>
+</p>
 
 <hr>
 
@@ -115,22 +73,75 @@
 <h3>Full Stack &amp; Backend</h3>
 
 <ul>
-  <li><a href="https://github.com/TatyOko28/Ecommerce-Java-Spring-Angular"><b>E-commerce</b></a> (Java, Spring Boot, Angular)</li>
-  <li><a href="https://github.com/TatyOko28/Microservices-java-spring"><b>Microservices</b></a> (Java, Spring)</li>
-  <li><a href="https://github.com/TatyOko28/Bank-Rest"><b>Bank REST API</b></a> (backend only)</li>
-  <li><a href="https://github.com/TatyOko28/Whatsapp-clone"><b>WhatsApp Clone</b></a></li>
-  <li><a href="https://github.com/TatyOko28/spring-boot-3-microservices?tab=readme-ov-file"><b>spring-boot-3-microservices</b></a></li>
+  <li>
+    <a href="https://github.com/TatyOko28/Ecommerce-Java-Spring-Angular">
+      <b>E-commerce</b>
+    </a> (Java, Spring Boot, Angular)
+  </li>
+
+  <li>
+    <a href="https://github.com/TatyOko28/Microservices-java-spring">
+      <b>Microservices</b>
+    </a> (Java, Spring)
+  </li>
+
+  <li>
+    <a href="https://github.com/TatyOko28/Bank-Rest">
+      <b>Bank REST API</b>
+    </a> (backend only)
+  </li>
+
+  <li>
+    <a href="https://github.com/TatyOko28/Whatsapp-clone">
+      <b>WhatsApp Clone</b>
+    </a>
+  </li>
+
+  <li>
+    <a href="https://github.com/TatyOko28/spring-boot-3-microservices?tab=readme-ov-file">
+      <b>spring-boot-3-microservices</b>
+    </a>
+  </li>
 </ul>
 
 <h3>Live Applications</h3>
 
 <ul>
-  <li><a href="https://kuper.ru/"><b>Kuper (E-commerce)</b></a></li>
-  <li><a href="https://www.webdoctors.com/"><b>web doctors</b></a></li>
-  <li><a href="https://www.jobup.ch/en/"><b>Find a job that truly fits you</b></a></li>
-  <li><a href="https://www.pif.gov.sa/en/"><b>Investments </b></a></li>
-  <li><a href="https://sprir.netlify.app/"><b>Sprir Platform</b></a></li>
-  <li><a href="https://sponb.netlify.app/"><b>Sponb Platform</b></a></li>
+  <li>
+    <a href="https://kuper.ru/">
+      <b>Kuper (E-commerce)</b>
+    </a>
+  </li>
+
+  <li>
+    <a href="https://www.webdoctors.com/">
+      <b>web doctors</b>
+    </a>
+  </li>
+
+  <li>
+    <a href="https://www.jobup.ch/en/">
+      <b>Find a job that truly fits you</b>
+    </a>
+  </li>
+
+  <li>
+    <a href="https://www.pif.gov.sa/en/">
+      <b>Investments</b>
+    </a>
+  </li>
+
+  <li>
+    <a href="https://sprir.netlify.app/">
+      <b>Sprir Platform</b>
+    </a>
+  </li>
+
+  <li>
+    <a href="https://sponb.netlify.app/">
+      <b>Sponb Platform</b>
+    </a>
+  </li>
 </ul>
 
 <hr>
